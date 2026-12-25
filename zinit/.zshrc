@@ -208,7 +208,7 @@ zinit ice wait"2" lucid from"gh-r" as"command" pick"gitleaks"
 zinit light gitleaks/gitleaks
 
 # direnv/direnv
-zinit ice wait"2" lucid from"gh-r" as"command" extract mv"direnv* -> direnv" pick"direnv" \
+zinit ice lucid from"gh-r" as"command" extract mv"direnv* -> direnv" pick"direnv" \
   atclone'chmod +x direnv; ./direnv hook zsh > zhook.zsh' \
   atpull'%atclone' \
   src"zhook.zsh"
