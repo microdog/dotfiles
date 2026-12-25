@@ -64,8 +64,10 @@ zinit load starship/starship
 # zdharma-continuum/fast-syntax-highlighting
 # zsh-users/zsh-completions
 # zsh-users/zsh-autosuggestions
+# nocd: compinit forks jobs while the turbo prompt is live, and zsh redraws the
+# prompt during them; without it the redraw shows the plugin directory.
 zinit wait lucid light-mode for \
-  atinit"zicompinit; zicdreplay" \
+  atinit"zicompinit; zicdreplay" nocd \
       zdharma-continuum/fast-syntax-highlighting \
   atload"_zsh_autosuggest_start" \
       zsh-users/zsh-autosuggestions \
